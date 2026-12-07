@@ -1,0 +1,5 @@
+/* Your brand: added by Ultimate Web Templates customizer */
+:root{--brand:#1f6feb;--on-brand:#ffffff;--bs-primary:#1f6feb;--bs-primary-rgb:31,111,235;--bs-link-color:#1f6feb;--bs-link-hover-color:#1f6feb}
+.btn-primary,.btn-xl,.btn-primary:hover,.btn-primary:focus,.bg-primary,input[type=submit],button[type=submit]{background-color:#1f6feb!important;background-image:none!important;border-color:#1f6feb!important;color:#ffffff!important}
+.text-primary,a.text-primary{color:#1f6feb!important}.border-primary{border-color:#1f6feb!important}.btn-outline-primary{color:#1f6feb!important;border-color:#1f6feb!important}
+::selection{background:#1f6feb;color:#ffffff}

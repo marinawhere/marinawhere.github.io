@@ -1,0 +1,17 @@
+Your customized template from Ultimate Web Templates (ultimatewebtemplates.com)
+
+What changed:
+- every page: your name in the header, footer and title, plus your phone, email and town wherever the samples were
+- index.html: your headline and short line
+- your-brand.css: your colors and font (linked from your pages, if you changed them)
+
+Put it online in two minutes: open https://app.netlify.com/drop and drag this zip onto the page. Sign up free to keep the site.
+START-HERE.html explains every step in plain words.
+
+Next steps:
+1. Open index.html in a code editor and change the rest of the text.
+2. Replace the images in the image folder with your own (same file names, or update the links).
+3. Upload the whole folder to your web host.
+
+License: keep LICENSE.txt in this folder. 
+Read the license in plain words on the template page.
