@@ -1,70 +1,645 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
+
 <head>
-	<meta charset="utf-8">
-	<meta name="viewport" content="width=device-width, initial-scale=1">
-	<title>Завтрак чемпионов</title>
+  <title>Dance - Free Dance Studio HTML Template</title>
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="format-detection" content="telephone=no">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="author" content="">
+  <meta name="keywords" content="">
+  <meta name="description" content="">
+  <link rel="stylesheet" type="text/css" href="css/vendor.css">
+  <link rel="stylesheet" type="text/css" href="fonts/icomoon.css">
 
-	<link rel="stylesheet" type="text/css" href="style.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-4bw+/aepP/YC94hEpVNVgiZdgIC5+VKNBQNGCHeKRQN+PtmoHDEXuppvnDJzQIu9" crossorigin="anonymous">
+
+  <link rel="stylesheet" type="text/css" href="style.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper/swiper-bundle.min.css">
+
 </head>
+
 <body>
-	<header>
-		<h1>Завтрак чемпионов</h1>
-		<ul>
-			<li>О группе</li>
-			<li>Афиша</li>
-			<li>Музыка</li>
-			<li>Магазин</li>
-			<li>Медиа</li>
-			<li>Архив</li>
-		</ul>
-	</header>
 
-	<main>
-		<h2>Новый релиз</h2>
-		<h2>Ближайший концерт</h2>
-		<button>Купить билет</button>
-		<h2>Наши мероприятия</h2>
-		<section class="container">
-			<article>
-				<h2>1 Lorem ipsum dolor</h2>
-				<p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod
-		tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam,
-		quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo
-		consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse
-		cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non
-		proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
-			</article>
+  <div class="preloader-wrapper">
+    <div class="preloader">
+    </div>
+  </div>
 
-			<article>
-				<h2>2 Lorem ipsum dolor</h2>
-				<p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod
-		tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam,
-		quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo
-		consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse
-		cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non
-		proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
-			</article>
+  <nav class="navbar navbar-expand-lg navbar-light bg-light fixed-top py-4">
+    <div class="container-fluid">
+      <div class="main-logo">
+        <a href="index.html">
+          <img src="images/main-logo.png" alt="logo">
+        </a>
+      </div>
+      <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNavbar"
+        aria-controls="offcanvasNavbar">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="offcanvas offcanvas-end" tabindex="-1" id="offcanvasNavbar" aria-labelledby="offcanvasNavbarLabel">
+        <div class="offcanvas-header">
+          <h5 class="offcanvas-title" id="offcanvasNavbarLabel">Menu</h5>
+          <button type="button" class="btn-close text-reset" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+        </div>
+        <div class="offcanvas-body">
+          <ul class="navbar-nav justify-content-end align-items-center flex-grow-1 pe-3 gap-4">
+            <li class="nav-item text-uppercase">
+              <a href="#" class="nav-link active">Home</a>
+            </li>
+            <li class="nav-item text-uppercase">
+              <a href="blog.html" class="nav-link">Blog</a>
+            </li>
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle" href="#" id="dropdownPages" data-bs-toggle="dropdown"
+                aria-haspopup="true" aria-expanded="false">Pages</a>
+              <ul class="dropdown-menu" aria-labelledby="dropdownPages">
+                <li>
+                  <a href="about.html" class="dropdown-item text-uppercase">About Us <span
+                      class="badge bg-dark">PRO</span></a>
+                </li>
+                <li>
+                  <a href="classes.html" class="dropdown-item text-uppercase">Class Schedule <span
+                      class="badge bg-dark">PRO</span></a>
+                </li>
+                <li>
+                  <a href="shop.html" class="dropdown-item text-uppercase">Shop <span
+                      class="badge bg-dark">PRO</span></a>
+                </li>
+                <li>
+                  <a href="single-product.html" class="dropdown-item text-uppercase">Single Product <span
+                      class="badge bg-dark">PRO</span></a>
+                </li>
+                <li>
+                  <a href="blog.html" class="dropdown-item text-uppercase">Blog <span
+                      class="badge bg-dark">PRO</span></a>
+                </li>
+                <li>
+                  <a href="single-post.html" class="dropdown-item text-uppercase">Single Post <span
+                      class="badge bg-dark">PRO</span></a>
+                </li>
+                <li>
+                  <a href="styles.html" class="dropdown-item text-uppercase">Styles <span
+                      class="badge bg-dark">PRO</span></a>
+                </li>
+                <li>
+                  <a href="contact.html" class="dropdown-item text-uppercase">Contact <span
+                      class="badge bg-dark">PRO</span></a>
+                </li>
+                <li>
+                  <a href="thank-you.html" class="dropdown-item text-uppercase">Thank You <span
+                      class="badge bg-dark">PRO</span></a>
+                </li>
+              </ul>
+            </li>
+            <li class="nav-item text-uppercase">
+              <a href="shop.html" class="nav-link">Shop</a>
+            </li>
+            <li class="nav-item text-uppercase">
+              <a href="contact.html" class="nav-link">Contact</a>
+            </li>
+            <li class="nav-item text-uppercase">
+              <a href="https://templatesjungle.gumroad.com/l/dance-html-website-template" target="_blank"
+                class="item-anchor btn btn-outline-primary rounded-pill">Get PRO</a>
+            </li>
+            <li class="user-items">
+              <div class="search-bar">
+                <a href="#" class="search-button search-toggle" data-selector=".primary-nav">
+                  <i class="icon icon-search"></i>
+                </a>
+                <form role="search" method="get" class="search-box" action="index.html">
+                  <input class="search-field search-input" placeholder="Search" type="search">
+                </form>
+              </div>
+              <a href="#" class="shopping-cart">
+                <i class="icon icon-shopping-cart"></i>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </nav>
 
-			<article>
-				<h2>3 Lorem ipsum dolor</h2>
-				<p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod
-		tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam,
-		quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo
-		consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse
-		cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non
-		proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
-			</article>
-		</section>
-		<p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod
-		tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam,
-		quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo
-		consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse
-		cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non
-		proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
-	</main>
+  <section id="hero-section" class="text-center jarallax mt-5 py-5">
+    <img src="images/dance-banner3.jpg" alt="dancer" class="jarallax-img">
+    <div class="banner-content py-5 my-5">
+      <div class="container">
+        <div class="row justify-content-center">
+          <div class="col-md-6">
+            <h1 class="text-white display-1 mt-5">Jazz Dance Academy</h1>
+            <span class="text-white">Lorem ipsum dolor sit amet consectetur adipisicing elit. Sint, exercitationem
+              dolorem
+              at delectus laborum dolores obcaecati ad aperiam saepe quo tempora culpa maxime a minima ducimus eius, cum
+              aliquid atque.</span>
+            <div class="buttons d-flex flex-wrap justify-content-center gap-3 my-4">
+              <a href="#" class="btn btn-medium btn-primary rounded-pill">Class Schedule</a>
+              <a href="#" class="btn btn-medium btn-dark rounded-pill">Register Now</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
 
-	<footer>
-	</footer>
+  <section id="about-us" class="padding-large">
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-md-6">
+          <img src="images/introimg.png" alt="image" class="img-fluid">
+        </div>
+        <div class="col-md-6">
+          <div class="block-text">
+            <h2 class="section-title" data-aos="fade-up" data-aos-delay="0">
+              <span class="text-primary">Welcome To Our</span> Dance Studio
+            </h2>
+            <p data-aos="fade-up" data-aos-delay="100">Lorem Ipsum is simply dummy text of the printing and typesetting
+              industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown
+              printer took a galley of type and scrambled it to make a type specimen book.</p>
+            <p data-aos="fade-up" data-aos-delay="100">It was popularised in the 1960s with the release of Letraset
+              sheets containing Lorem Ipsum passages, and more recently with desktop publishing software like Aldus
+              PageMaker including versions of Lorem Ipsum.</p>
+            <div class="btn-left" data-aos="fade-up" data-aos-delay="200">
+              <a href="about.html" class="btn btn-outline-primary btn-pill btn-medium">About Us</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="videos">
+    <div class="container-fluid">
+      <div class="row">
+        <div class="section-header">
+          <h2 class="section-title text-center">
+            <span class="text-primary">Join</span> Our Classes
+          </h2>
+        </div>
+        <div class="row">
+          <div class="col-md-6">
+            <div class="class-item" data-aos="fade" data-aos-delay="0">
+              <figure>
+                <img src="images/video-item.jpg" alt="video">
+                <figcaption class="p-5 text-white">
+                  <h2 class="text-white m-0">Salsa</h2>
+                  <p class="m-0">Lorem consequatur eligendi vel esse culpa repudiandae</p>
+                  <a href="#" class="btn btn-outline-light rounded-pill">Register Now</a>
+                </figcaption>
+              </figure>
+            </div>
+          </div>
+          <div class="col-md-6">
+            <div class="class-item" data-aos="fade" data-aos-delay="100">
+              <figure>
+                <img src="images/video-item1.jpg" alt="video">
+                <figcaption class="p-5 text-white">
+                  <h2 class="text-white m-0">Contemporary</h2>
+                  <p class="m-0">Lorem consequatur eligendi vel esse culpa repudiandae</p>
+                  <a href="#" class="btn btn-outline-light rounded-pill">Register Now</a>
+                </figcaption>
+              </figure>
+            </div>
+          </div>
+        </div>
+        <div class="row">
+          <div class="col-md-4">
+            <div class="class-item" data-aos="fade" data-aos-delay="200">
+              <figure>
+                <img src="images/video-item2.jpg" alt="video">
+                <figcaption class="p-5 text-white">
+                  <h2 class="text-white m-0">Hip Hop</h2>
+                  <p class="m-0">Lorem consequatur eligendi vel esse culpa repudiandae</p>
+                  <a href="#" class="btn btn-outline-light rounded-pill">Register Now</a>
+                </figcaption>
+              </figure>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="class-item" data-aos="fade" data-aos-delay="300">
+              <figure>
+                <img src="images/video-item3.jpg" alt="video">
+                <figcaption class="p-5 text-white">
+                  <h2 class="text-white m-0">Ballet</h2>
+                  <p class="m-0">Lorem consequatur eligendi vel esse culpa repudiandae</p>
+                  <a href="#" class="btn btn-outline-light rounded-pill">Register Now</a>
+                </figcaption>
+              </figure>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="class-item" data-aos="fade" data-aos-delay="400">
+              <figure>
+                <img src="images/video-item4.jpg" alt="video">
+                <figcaption class="p-5 text-white">
+                  <h2 class="text-white m-0">Musical Theatre</h2>
+                  <p class="m-0">Lorem consequatur eligendi vel esse culpa repudiandae</p>
+                  <a href="#" class="btn btn-outline-light rounded-pill">Register Now</a>
+                </figcaption>
+              </figure>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="my-2 py-2 my-lg-5 py-lg-5">
+    <div class="container">
+      <h2>Ongoing Classes for Kids</h2>
+      <div class="table-responsive">
+        <table class="table table-striped
+        table-hover	
+        table-borderless
+        align-middle">
+          <thead>
+            <tr>
+              <th>class</th>
+              <th>Date</th>
+              <th>Time</th>
+              <th>Age</th>
+              <th>Fee</th>
+              <th>Register</th>
+            </tr>
+          </thead>
+          <tbody class="table-group-divider">
+            <tr>
+              <td><strong>Junior Ballet</strong></td>
+              <td>August 15-29</td>
+              <td>9:00 AM to 11:00 AM</td>
+              <td>7-9</td>
+              <td>$150</td>
+              <td><a href="#" class="btn btn-outline-dark rounded-pill">Register</a></td>
+            </tr>
+            <tr>
+              <td><strong>Fun Workshop</strong></td>
+              <td>August 15-29</td>
+              <td>9:00 AM to 11:00 AM</td>
+              <td>7-9</td>
+              <td>$150</td>
+              <td><a href="#" class="btn btn-outline-dark rounded-pill">Register</a></td>
+            </tr>
+            <tr>
+              <td><strong>PlayGroup</strong></td>
+              <td>August 15-29</td>
+              <td>9:00 AM to 11:00 AM</td>
+              <td>7-9</td>
+              <td>$150</td>
+              <td><a href="#" class="btn btn-outline-dark rounded-pill">Register</a></td>
+            </tr>
+            <tr>
+              <td><strong>Story Ballet</strong></td>
+              <td>August 15-29</td>
+              <td>9:00 AM to 11:00 AM</td>
+              <td>7-9</td>
+              <td>$150</td>
+              <td><a href="#" class="btn btn-outline-dark rounded-pill">Register</a></td>
+            </tr>
+          </tbody>
+          <tfoot>
+
+          </tfoot>
+        </table>
+      </div>
+
+      <div class="btn-center">
+        <a href="classes.html" class="btn btn-outline-primary btn-pill btn-medium">View Class Schedule</a>
+      </div>
+
+    </div>
+  </section>
+
+  <section id="products" class="padding-medium">
+    <div class="section-header text-center">
+      <h2 class="section-title">
+        <span class="text-primary">Check Our</span> Best Selling Products
+      </h2>
+    </div>
+    <div class="container">
+      <div class="swiper product-swiper product-content">
+        <div class="swiper-wrapper">
+          <div class="swiper-slide">
+            <div class="product-item">
+              <div class="image-holder align-center">
+                <img src="images/product-thumb-1.jpg" alt="shirt">
+              </div>
+              <div class="products-title text-center">
+                <a href="single-product.html">Baggy Black T-Shirt</a>
+                <span class="price text-primary">$40.00</span>
+              </div>
+            </div>
+          </div>
+          <div class="swiper-slide">
+            <div class="product-item">
+              <div class="image-holder align-center">
+                <img src="images/product-thumb-2.jpg" alt="shoes">
+              </div>
+              <div class="products-title text-center">
+                <a href="single-product.html">Spikenard Sneakers</a>
+                <span class="price text-primary">$35.00</span>
+              </div>
+            </div>
+          </div>
+          <div class="swiper-slide">
+            <div class="product-item">
+              <div class="image-holder align-center">
+                <img src="images/product-thumb-3.jpg" alt="sweatshirt">
+              </div>
+              <div class="products-title text-center">
+                <a href="single-product.html">Skeen Sweatshirt</a>
+                <span class="price text-primary">$22.00</span>
+              </div>
+            </div>
+          </div>
+          <div class="swiper-slide">
+            <div class="product-item">
+              <div class="image-holder align-center">
+                <img src="images/product-thumb-4.jpg" alt="shirt">
+              </div>
+              <div class="products-title text-center">
+                <a href="single-product.html">Baggy Black T-Shirt</a>
+                <span class="price text-primary">$12.00</span>
+              </div>
+            </div>
+          </div>
+          <div class="swiper-slide">
+            <div class="product-item">
+              <div class="image-holder align-center">
+                <img src="images/product-thumb-5.jpg" alt="shoes">
+              </div>
+              <div class="products-title text-center">
+                <a href="single-product.html">Spikenard Sneakers</a>
+                <span class="price text-primary">$12.00</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="btn-center">
+      <a href="#" class="btn btn-outline-primary btn-pill btn-medium">View All Products</a>
+    </div>
+  </section>
+
+  <section class="inspiring-quote bg-light-grey padding-large">
+    <div class="container">
+      <div class="row">
+        <div class="section-header text-center">
+          <h2 class="section-title">
+            <span class="text-primary">Daily Inspiring</span> Quote
+          </h2>
+        </div>
+        <div class="quotation">
+          <blockquote class="blockquote align-center">
+            <p>"I'm going to search for my star until i find it. It's hidden in the drawer of innocence, wrapped in a
+              scarf of wonder."</p>
+            <span class="author">-Michael Jackson</span>
+          </blockquote>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="blog" class="latest-blogs padding-large">
+    <div class="container">
+      <div class="section-header text-center">
+        <h2 class="section-title">
+          <span class="text-primary">Read Our</span> Latest Blog Posts
+        </h2>
+      </div>
+      <div class="row">
+        <div class="col-md-4">
+          <div class="post-item" data-aos="fade" data-aos-delay="0">
+            <figure class="zoom-effect">
+              <img src="images/post-item1.jpg" alt="postitem" class="blog-image">
+            </figure>
+            <div class="post-content">
+              <div class="meta-tags">
+                <span class="meta-date">Posted on Jan 30, 2020</span>
+                <span class="meta-author">By <a href="#">Admin</a></span>
+              </div>
+              <h3 class="post-title">
+                <a href="single-post.html">Dancing Acts Like Meditation</a>
+              </h3>
+              <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the
+                industry's standard dummy text ever since the 1500s. <a href="#" class="link">Read More</a>
+              </p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="post-item" data-aos="fade" data-aos-delay="100">
+            <figure class="zoom-effect">
+              <img src="images/post-item2.jpg" alt="postitem" class="blog-image">
+            </figure>
+            <div class="post-content">
+              <div class="meta-tags">
+                <span class="meta-date">Posted on Feb 10, 2020</span>
+                <span class="meta-author">By <a href="#">Admin</a></span>
+              </div>
+              <h3 class="post-title">
+                <a href="single-post.html">First Step Of Dance Is Full Of Joys</a>
+              </h3>
+              <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the
+                industry's standard dummy text ever since the 1500s. <a href="#" class="link">Read More</a>
+              </p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="post-item" data-aos="fade" data-aos-delay="200">
+            <figure class="zoom-effect">
+              <img src="images/post-item3.jpg" alt="postitem" class="blog-image">
+            </figure>
+            <div class="post-content">
+              <div class="meta-tags">
+                <span class="meta-date">Posted on Feb 15, 2020</span>
+                <span class="meta-author">By <a href="#">Admin</a></span>
+              </div>
+              <h3 class="post-title">
+                <a href="single-post.html">Journey For Being Ballerina</a>
+              </h3>
+              <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the
+                industry's standard dummy text ever since the 1500s. <a href="#" class="link">Read More</a>
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="btn-center">
+        <a href="blog.html" class="btn btn-outline-primary btn-pill btn-medium">Read All Blog</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="newsletter" class="newsletter padding-large no-padding-top">
+    <div class="container position-relative">
+      <div class="row justify-content-center">
+        <div class="col-md-4">
+          <div class="image-holder">
+            <img src="images/newsletterimg.png" alt="dancer" class="newsletter-image">
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="form-content">
+            <div class="section-header">
+              <h2 class="section-title text-center mb-0">
+                <span class="text-primary">Sign Up To</span> Get Connected
+              </h2>
+            </div>
+            <form id="form">
+              <input type="text" name="fullname" placeholder="Your Full Name" data-name="fullname"
+                class="bg-light u-full-width">
+              <input type="text" name="email" placeholder="Type Your Email" required="" data-name="email"
+                class="bg-light u-full-width">
+              <div class="btn-submit align-center">
+                <button class="submit btn btn-pill btn-medium btn-primary btn-full" type="submit">Subscribe</button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="instagram">
+    <div class="section-header text-center">
+      <h2 class="section-title">
+        <span class="text-primary">Check Our</span> Instagram Posts
+      </h2>
+    </div>
+    <div class="container-fluid">
+      <div class="row">
+        <div class="instagram-content d-flex flex-wrap justify-content-center">
+          <div class="col-md-2 col-sm-4">
+            <figure class="zoom-effect magnific">
+              <a href="images/largeitem1.jpg">
+                <img src="images/item1.jpg" alt="instagram">
+                <div class="icon-overlay">
+                  <i class="icon icon-instagram1"></i>
+                </div>
+              </a>
+            </figure>
+          </div>
+          <div class="col-md-2 col-sm-4">
+            <figure class="zoom-effect magnific">
+              <a href="images/largeitem2.jpg">
+                <img src="images/item2.jpg" alt="instagram">
+                <div class="icon-overlay">
+                  <i class="icon icon-instagram1"></i>
+                </div>
+              </a>
+            </figure>
+          </div>
+          <div class="col-md-2 col-sm-4">
+            <figure class="zoom-effect magnific">
+              <a href="images/largeitem3.jpg">
+                <img src="images/item3.jpg" alt="instagram">
+                <div class="icon-overlay">
+                  <i class="icon icon-instagram1"></i>
+                </div>
+              </a>
+            </figure>
+          </div>
+          <div class="col-md-2 col-sm-4">
+            <figure class="zoom-effect magnific">
+              <a href="images/largeitem4.jpg">
+                <img src="images/item4.jpg" alt="instagram">
+                <div class="icon-overlay">
+                  <i class="icon icon-instagram1"></i>
+                </div>
+              </a>
+            </figure>
+          </div>
+          <div class="col-md-2 col-sm-4">
+            <figure class="zoom-effect magnific">
+              <a href="images/largeitem5.jpg">
+                <img src="images/item5.jpg" alt="instagram">
+                <div class="icon-overlay">
+                  <i class="icon icon-instagram1"></i>
+                </div>
+              </a>
+            </figure>
+          </div>
+          <div class="col-md-2 col-sm-4">
+            <figure class="zoom-effect magnific">
+              <a href="images/largeitem6.jpg">
+                <img src="images/item6.jpg" alt="instagram">
+                <div class="icon-overlay">
+                  <i class="icon icon-instagram1"></i>
+                </div>
+              </a>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <footer id="footer" class="padding-large">
+    <div class="container">
+      <div class="footer-content row">
+        <div class="col-md-4">
+          <div class="footer-menu">
+            <ul class="d-flex list-unstyled justify-content-md-start justify-content-center">
+              <li>
+                <a href="#">Home</a>
+              </li>
+              <li>
+                <a href="#">Privacy Policy</a>
+              </li>
+              <li>
+                <a href="#">Terms</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="footer-logo align-center">
+            <img src="images/main-logo.png" alt="logo">
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="social-links">
+            <ul class="d-flex list-unstyled justify-content-md-end justify-content-center">
+              <li>
+                <a href="#">
+                  <i class="icon icon-facebook"></i>
+                </a>
+              </li>
+              <li>
+                <a href="#">
+                  <i class="icon icon-twitter"></i>
+                </a>
+              </li>
+              <li>
+                <a href="#">
+                  <i class="icon icon-youtube"></i>
+                </a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+  <div id="footer-bottom">
+    <div class="container">
+      <div class="copyright align-center">
+        <p>Free HTML Template by <a href="http://www.templatesjungle.com/">TemplatesJungle</a>
+        </p>
+      </div>
+    </div>
+  </div>
+  <script src="js/jquery-1.11.0.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-HwwvtgBNo3bZJJLYd8oVXjrBZt8cqVSpeBNS5n7C8IVInixGAoxmnlMuBnhbgrkm"
+    crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/swiper/swiper-bundle.min.js"></script>
+  <script src="js/plugins.js"></script>
+  <script src="js/script.js"></script>
 </body>
+
 </html>
